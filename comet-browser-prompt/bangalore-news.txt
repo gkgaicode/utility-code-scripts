@@ -1,0 +1,26 @@
+Give me the latest news for Bengaluru (Bangalore) and Karnataka as of today.
+
+Requirements:
+1. Use current, verified reporting; prioritize reputable sources and clearly state the date/time of the update.
+2. Separate the briefing into:
+   - Bengaluru city news
+   - Karnataka state news
+   - Business, infrastructure, and tech
+   - Politics and governance
+   - Crime, safety, and public services
+   - Weather, traffic, transport, and civic alerts
+3. For each item, give:
+   - A concise headline
+   - A 1–2 sentence factual summary
+   - Why it matters to residents, if relevant
+   - Source link(s)
+4. Highlight breaking or developing stories first.
+5. Include practical updates: metro, BMTC/KSRTC, road closures, traffic, weather, power/water issues, school or office advisories, and public-health notices.
+6. Flag any claims that are unverified, disputed, or still developing.
+7. End with a “What to watch today” section listing 3–5 stories likely to develop.
+8. Keep the response concise, scannable, and free of speculation.
+
+---
+
+Give me today’s top 10 Bengaluru and Karnataka news updates. Group them by Bengaluru, Karnataka, business/infrastructure,
+and civic/transport alerts. For each: one-line headline, 1–2 sentence summary, source, and timestamp. Flag developing or unverified stories.
