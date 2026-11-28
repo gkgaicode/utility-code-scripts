@@ -1,0 +1,21 @@
+Give me the latest news for Vijayawada, Guntur, and Andhra Pradesh as of today, [current time] IST.
+
+Requirements:
+1. Use current, verified reporting; prioritize reputable sources and clearly state the date/time of the update.
+2. Separate the briefing into:
+   - Vijayawada, Guntur city news
+   - Andhra Pradesh state news
+   - Business, infrastructure, and tech
+   - Politics and governance
+   - Crime, safety, and public services
+   - Weather, traffic, transport, and civic alerts
+3. For each item, give:
+   - A concise headline
+   - A 1–2 sentence factual summary
+   - Why it matters to residents, if relevant
+   - Source link(s)
+4. Highlight breaking or developing stories first.
+5. Include practical updates: road closures, traffic, weather, power/water issues, school or office advisories, and public-health notices.
+6. Flag any claims that are unverified, disputed, or still developing.
+7. End with a “What to watch today” section listing 3–5 stories likely to develop.
+8. Keep the response concise, scannable, and free of speculation.
