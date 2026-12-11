@@ -1,5 +1,7 @@
 Comprehensive Study Notes: Claude Code Masterclass (2026)
 
+https://www.youtube.com/watch?v=05aY2LRIC3s&t=3989s
+
 This document serves as an exhaustive, grounded masterclass study guide and technical reference for Claude Code, derived directly from Mayank Aggarwal's 2026 curriculum. It covers system architecture, multi-OS installation workflows, CLI slash commands, interactive permission security models, workspace memory configurations (.claude/ directories and CLAUDE.md), token economics, context rot mitigation, reusable skills, automation hooks, Model Context Protocol (MCP) integrations, sub-agents, parallel agent teams, scheduled background loops, and autonomous agentic workflows.
 
 A. Video Overview
